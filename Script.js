@@ -1,11 +1,11 @@
 const videos = [
   {
     title: "ENHYPEN Drunk-Dazed Performance",
-    youtubeId: "VIDEO_ID_1"
+    youtubeId: "SQfKwZwbykzWudpL"
   },
   {
     title: "ENHYPEN Variety Episode 1",
-    youtubeId: "VIDEO_ID_2"
+    youtubeId: "vXuu3hHOKqblCEhb"
   }
 ];
 
